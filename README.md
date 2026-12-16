@@ -1,3 +1,17 @@
+
+
+https://github.com/user-attachments/assets/a3fcd6c6-8fdc-4b8e-8d90-4b504c3a4267
+
+
+
+
+
+
+
+
+
+
+
 Built by **Jordan Le** (Le Van Anh Tan)
 # QAJD — AI Test Case Generator & QA Toolkit
 
